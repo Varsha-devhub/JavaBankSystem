@@ -1,0 +1,217 @@
+System deposited 1000. Balance is : 3000
+Amount 1500 withdrawed Successfully by Nadira balance is 1500
+Amount 1500 withdrawed Successfully by Deepa balance is 0
+Arun  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Deepa deposited 1000. Balance is : 1000
+Arun  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Nadira deposited 1000. Balance is : 2000
+Amount 1500 withdrawed Successfully by Arun balance is 500
+Arun deposited 1000. Balance is : 1500
+Amount 1500 withdrawed Successfully by Deepa balance is 0
+Nadira  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Deepa deposited 1000. Balance is : 1000
+Nadira  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Arun  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Deepa  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+System deposited 10000. Balance is : 12000
+Amount 1500 withdrawed Successfully by Nadira balance is 10500
+Amount 1500 withdrawed Successfully by Deepa balance is 9000
+Amount 1500 withdrawed Successfully by Arun balance is 7500
+Nadira deposited 1000. Balance is : 8500
+Deepa deposited 1000. Balance is : 9500
+Arun deposited 1000. Balance is : 10500
+Amount 1500 withdrawed Successfully by Nadira balance is 9000
+Amount 1500 withdrawed Successfully by Deepa balance is 7500
+Amount 1500 withdrawed Successfully by Arun balance is 6000
+Nadira deposited 1000. Balance is : 7000
+Deepa deposited 1000. Balance is : 8000
+Arun deposited 1000. Balance is : 9000
+Amount 1500 withdrawed Successfully by Nadira balance is 7500
+Amount 1500 withdrawed Successfully by Deepa balance is 6000
+Amount 1500 withdrawed Successfully by Arun balance is 4500
+Nadira deposited 1000. Balance is : 5500
+Deepa deposited 1000. Balance is : 6500
+Arun deposited 1000. Balance is : 7500
+Amount 1500 withdrawed Successfully by Deepa balance is 6000
+Amount 1500 withdrawed Successfully by Nadira balance is 4500
+Amount 1500 withdrawed Successfully by Arun balance is 3000
+Nadira deposited 1000. Balance is : 4000
+Deepa deposited 1000. Balance is : 5000
+Arun deposited 1000. Balance is : 6000
+Amount 1500 withdrawed Successfully by Deepa balance is 500
+Nadira  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Arun  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Deepa deposited 1000. Balance is : 1500
+Amount 1500 withdrawed Successfully by Nadira balance is 0
+Arun  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Nadira deposited 1000. Balance is : 1000
+Arun  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Deepa  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Nadira  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Arun deposited 1000. Balance is : 3000
+Deepa deposited 1000. Balance is : 4000
+Nadira deposited 1000. Balance is : 5000
+Amount 1500 withdrawed Successfully by Arun balance is 3500
+Amount 1500 withdrawed Successfully by Deepa balance is 2000
+Amount 1500 withdrawed Successfully by Nadira balance is 500
+Arun deposited 1000. Balance is : 1500
+Deepa deposited 1000. Balance is : 2500
+Nadira deposited 1000. Balance is : 3500
+Amount 1500 withdrawed Successfully by Deepa balance is 2000
+Amount 1500 withdrawed Successfully by Arun balance is 500
+Nadira  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Arun deposited 1000. Balance is : 1500
+Amount 1500 withdrawed Successfully by Nadira balance is 0
+Deepa deposited 1000. Balance is : 1000
+Nadira deposited 1000. Balance is : 2000
+Amount 1500 withdrawed Successfully by Arun balance is 500
+Deepa  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Nadira  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Arun deposited 1000. Balance is : 1500
+Amount 1500 withdrawed Successfully by Deepa balance is 0
+Nadira  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Deepa deposited 1000. Balance is : 1000
+Nadira  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Arun  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Deepa  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Arun deposited 1000. Balance is : 3000
+Nadira deposited 1000. Balance is : 4000
+Deepa deposited 1000. Balance is : 5000
+Amount 1500 withdrawed Successfully by Arun balance is 3500
+Amount 1500 withdrawed Successfully by Deepa balance is 2000
+Amount 1500 withdrawed Successfully by Nadira balance is 500
+Arun deposited 1000. Balance is : 1500
+Deepa deposited 1000. Balance is : 2500
+Nadira deposited 1000. Balance is : 3500
+Amount 1500 withdrawed Successfully by Deepa balance is 2000
+Amount 1500 withdrawed Successfully by Arun balance is 500
+Nadira  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Arun deposited 1000. Balance is : 1500
+Amount 1500 withdrawed Successfully by Nadira balance is 0
+Deepa deposited 1000. Balance is : 1000
+Nadira deposited 1000. Balance is : 2000
+Amount 1500 withdrawed Successfully by Arun balance is 500
+Deepa  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Nadira  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Arun deposited 1000. Balance is : 1500
+Amount 1500 withdrawed Successfully by Deepa balance is 0
+Nadira  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Deepa deposited 1000. Balance is : 1000
+Nadira  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Arun  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Deepa  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Arun deposited 1000. Balance is : 3000
+Nadira deposited 1000. Balance is : 4000
+Deepa deposited 1000. Balance is : 5000
+Amount 1500 withdrawed Successfully by Arun balance is 3500
+Amount 1500 withdrawed Successfully by Nadira balance is 2000
+Amount 1500 withdrawed Successfully by Deepa balance is 500
+Arun deposited 1000. Balance is : 1500
+Nadira deposited 1000. Balance is : 2500
+Deepa deposited 1000. Balance is : 3500
+Amount 1500 withdrawed Successfully by Arun balance is 2000
+Amount 1500 withdrawed Successfully by Deepa balance is 500
+Nadira  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Arun deposited 1000. Balance is : 1500
+Amount 1500 withdrawed Successfully by Nadira balance is 0
+Deepa deposited 1000. Balance is : 1000
+Nadira deposited 1000. Balance is : 2000
+Amount 1500 withdrawed Successfully by Arun balance is 500
+Deepa  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Arun deposited 1000. Balance is : 1500
+Amount 1500 withdrawed Successfully by Deepa balance is 0
+Nadira  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Deepa deposited 1000. Balance is : 1000
+Nadira  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Arun  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Deepa  is waiting to withdraw.Insufficient Balance.Kindly check Balance
+Arun deposited 1000. Balance is : 3000
+Nadira deposited 1000. Balance is : 4000
+Deepa deposited 1000. Balance is : 5000
+Amount 1500 withdrawed Successfully by Nadira balance is 3500
+Amount 1500 withdrawed Successfully by Deepa balance is 2000
+Amount 1500 withdrawed Successfully by Arun balance is 500
+Nadira deposited 500. Balance is : 1000
+Nadira deposited 1000. Balance is : 2000
+Deepa deposited 500. Balance is : 2500
+Deepa deposited 1000. Balance is : 3500
+Arun deposited 500. Balance is : 4000
+Arun deposited 1000. Balance is : 5000
+Amount 1500 withdrawed Successfully by Nadira balance is 3500
+Amount 1500 withdrawed Successfully by Deepa balance is 2000
+Amount 1500 withdrawed Successfully by Arun balance is 500
+Deepa deposited 500. Balance is : 1000
+Deepa deposited 1000. Balance is : 2000
+Nadira deposited 500. Balance is : 2500
+Nadira deposited 1000. Balance is : 3500
+Arun deposited 500. Balance is : 4000
+Arun deposited 1000. Balance is : 5000
+Amount 1500 withdrawed Successfully by Nadira balance is 3500
+Amount 1500 withdrawed Successfully by Deepa balance is 2000
+Amount 1500 withdrawed Successfully by Arun balance is 500
+Nadira deposited 500. Balance is : 1000
+Nadira deposited 1000. Balance is : 2000
+Arun deposited 500. Balance is : 2500
+Arun deposited 1000. Balance is : 3500
+Deepa deposited 500. Balance is : 4000
+Deepa deposited 1000. Balance is : 5000
+Amount 1500 withdrawed Successfully by Nadira balance is 3500
+Amount 1500 withdrawed Successfully by Deepa balance is 2000
+Amount 1500 withdrawed Successfully by Arun balance is 500
+Nadira deposited 500. Balance is : 1000
+Nadira deposited 1000. Balance is : 2000
+Deepa deposited 500. Balance is : 2500
+Deepa deposited 1000. Balance is : 3500
+Arun deposited 500. Balance is : 4000
+Arun deposited 1000. Balance is : 5000
+Amount 1500 withdrawed Successfully by Nadira balance is 3500
+Amount 1500 withdrawed Successfully by Deepa balance is 2000
+Amount 1500 withdrawed Successfully by Arun balance is 500
+Nadira deposited 500. Balance is : 1000
+Deepa deposited 500. Balance is : 1500
+Arun deposited 500. Balance is : 2000
+Arun deposited 1000. Balance is : 3000
+Nadira deposited 1000. Balance is : 4000
+Deepa deposited 1000. Balance is : 5000
+Amount 1500 withdrawed Successfully by Arun balance is 3500
+Amount 1500 withdrawed Successfully by Deepa balance is 2000
+Amount 1500 withdrawed Successfully by Nadira balance is 500
+Arun deposited 500. Balance is : 1000
+Arun deposited 1000. Balance is : 2000
+Nadira deposited 500. Balance is : 2500
+Nadira deposited 1000. Balance is : 3500
+Deepa deposited 500. Balance is : 4000
+Deepa deposited 1000. Balance is : 5000
+Amount 1500 withdrawed Successfully by Arun balance is 3500
+Amount 1500 withdrawed Successfully by Nadira balance is 2000
+Amount 1500 withdrawed Successfully by Deepa balance is 500
+Arun deposited 500. Balance is : 1000
+Arun deposited 1000. Balance is : 2000
+Nadira deposited 500. Balance is : 2500
+Nadira deposited 1000. Balance is : 3500
+Deepa deposited 500. Balance is : 4000
+Deepa deposited 1000. Balance is : 5000
+Amount 1500 withdrawed Successfully by Nadira balance is 3500
+Amount 1500 withdrawed Successfully by Arun balance is 2000
+Amount 1500 withdrawed Successfully by Deepa balance is 500
+Nadira deposited 500. Balance is : 1000
+Nadira deposited 1000. Balance is : 2000
+Arun deposited 500. Balance is : 2500
+Deepa deposited 500. Balance is : 3000
+Deepa deposited 1000. Balance is : 4000
+Arun deposited 1000. Balance is : 5000
+Amount 1500 withdrawed Successfully by Nadira balance is 3500
+Amount 1500 withdrawed Successfully by Arun balance is 2000
+Amount 1500 withdrawed Successfully by Deepa balance is 500
+Nadira deposited 500. Balance is : 1000
+Nadira deposited 1000. Balance is : 2000
+Arun deposited 500. Balance is : 2500
+Arun deposited 1000. Balance is : 3500
+Deepa deposited 500. Balance is : 4000
+Deepa deposited 1000. Balance is : 5000
+Amount 1500 withdrawed Successfully by Nadira balance is 3500
+Amount 1500 withdrawed Successfully by Arun balance is 2000
+Amount 1500 withdrawed Successfully by Deepa balance is 500
+Nadira deposited 500. Balance is : 1000
+Arun deposited 500. Balance is : 1500
+Deepa deposited 500. Balance is : 2000

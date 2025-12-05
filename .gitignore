@@ -1,0 +1,9 @@
+# Ignore compiled class files and IDE settings
+*.class
+*.log
+bin/
+out/
+target/
+.settings/
+.idea/
+.vscode/
