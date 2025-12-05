@@ -9,24 +9,37 @@ A multithreaded banking system that demonstrates synchronized deposit/withdraw, 
 - Transactions logged to `transactions.txt`
 
 ## Project Structure
+
 JavaBankSystem/
+
 ├── BankSimulator.java
+
 ├── BankAccount.java
+
 ├── transactions.txt
+
 └── README.md
 
 ## Sample Output
+
 Alice deposited 1000. Balance = 1000
+
 Bob withdrew 500. Balance = 500
+
 Alice withdrew 1500. Waiting...
+
 Bob deposited 2000. Balance = 2500
+
 Alice completed withdrawal. Balance = 1000
 
 ## Tech Stack
 
 Java 8+
+
 Multithreading
+
 synchronized / wait / notify
+
 File I/O
 
 ## License
